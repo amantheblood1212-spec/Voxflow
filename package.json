@@ -2,6 +2,6 @@
   "name": "voxflow",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "node server.js" },
+  "scripts": { "start": "node app.js" },
   "engines": { "node": "20.x" }
 }
